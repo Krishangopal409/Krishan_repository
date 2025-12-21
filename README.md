@@ -46,5 +46,5 @@
 - Are there specific regions or platforms that drive the majority of revenue?
 - How effective is order fulfillment and customer satisfaction?
 
-Dashboard interations <a href="">View Dashboard</a>
+Dashboard interations <a href="https://github.com/Krishangopal409/Krishan_repository/blob/main/Screenshot%202025-12-20%20130641.png">View Dashboard</a>
 
