@@ -48,3 +48,10 @@
 
 Dashboard interations <a href="https://github.com/Krishangopal409/Krishan_repository/blob/main/Screenshot%202025-12-20%20130641.png">View Dashboard</a>
 
+# Key Outcomes
+
+- Identified top-performing states and channels
+- Discovered women and adults as the primary customer base
+- Confirmed high delivery success rate with minimal returns
+- Enabled data-driven decisions through interactive filterin
+
