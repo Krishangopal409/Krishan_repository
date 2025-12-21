@@ -16,3 +16,21 @@
 - Top-performing states
 - Channel-wise sales distribution
 - Key insights reveal that women customers and adult age groups contribute the majority of sales, most orders are successfully delivered, and Amazon, Myntra, and Flipkart are the leading sales channels. The dashboard highlights regional and channel-specific growth opportunities while showcasing strong operational efficiency.
+
+# Tasks Performed
+
+- Cleaned and prepared raw sales data for analysis
+- Removed duplicates and handled missing values
+- Created pivot tables for aggregating sales, orders, and customer segments
+- Designed interactive charts and visuals:
+- Orders vs Sales trend
+- Sales by Gender
+- Orders Status distribution
+- Top 5 States by Sales
+- Age vs Gender analysis
+- Channel-wise order distribution
+- Added slicers for:
+- Sales Channel
+- Product Category
+- Month
+- Built a fully interactive Excel dashboard for business insights
