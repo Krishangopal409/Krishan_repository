@@ -55,3 +55,6 @@ Dashboard interations <a href="https://github.com/Krishangopal409/Krishan_reposi
 - Confirmed high delivery success rate with minimal returns
 - Enabled data-driven decisions through interactive filterin
 
+## Dashboard Image <img width="1825" height="771" alt="Screenshot 2025-12-20 130641" src="https://github.com/user-attachments/assets/5829b9d8-8e5d-498c-b1d5-038412185bce" />
+
+
