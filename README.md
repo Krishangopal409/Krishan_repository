@@ -34,3 +34,14 @@
 - Product Category
 - Month
 - Built a fully interactive Excel dashboard for business insights
+
+# Business Questions Answered
+
+- How do sales and order volumes trend over different months?
+- Which gender contributes the highest share of total sales?
+- What percentage of orders are delivered, returned, refunded, or cancelled?
+- Which states generate the highest sales revenue?
+- How does customer behavior vary by age group and gender?
+- Which online sales channels contribute the most orders?
+- Are there specific regions or platforms that drive the majority of revenue?
+- How effective is order fulfillment and customer satisfaction?
